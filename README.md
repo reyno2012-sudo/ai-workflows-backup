@@ -4,7 +4,8 @@
 
 [![Workflows](https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E5%B7%A5%E4%BD%9C%E6%B5%81-100%20%E4%B8%AA-2ea44f?style=flat-square)](#%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%80%BB%E7%9B%AE%E5%BD%95) [![Categories](https://img.shields.io/badge/%E8%B5%9B%E9%81%93%E5%88%86%E7%B1%BB-7%20%E5%A4%A7%E7%B1%BB-0969da?style=flat-square)](#%E8%B5%9B%E9%81%93%E5%88%86%E7%B1%BB%E5%AF%BC%E8%88%AA) [![Platform](https://img.shields.io/badge/%E9%80%82%E7%94%A8%E5%B9%B3%E5%8F%B0-Coze%20%28%E6%89%A3%E5%AD%90%29-6f42c1?style=flat-square)](#%E5%BF%AB%E9%80%9F%E5%AF%BC%E5%85%A5%E4%B8%8E%E9%81%BF%E5%9D%91%E6%8C%87%E5%8D%97) [![Visuals](https://img.shields.io/badge/%E8%A7%86%E8%A7%89%E6%A8%A1%E5%9E%8B-SORA2%20%C2%B7%20%E5%8D%B3%E6%A2%A6%20NANO-ff6b35?style=flat-square)](#7-sora2-%E4%B8%8E%E5%8D%B3%E6%A2%A6-nano-%E5%95%86%E4%B8%9A%E5%88%9B%E6%84%8F-12) [![Maintainer](https://img.shields.io/badge/%E7%BB%B4%E6%8A%A4%E8%80%85-%40reyno2012--sudo-24292f?style=flat-square)](https://github.com/reyno2012-sudo/)
 
-<img width="100%" alt="AI 工作流合集预览" src="https://github.com/user-attachments/assets/335740a0-c997-4063-b3d3-46714b0d2e06" />
+
+<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/2331eb61-7e92-4094-9256-0aa0c2dee4c6" />
 
 ## 项目简介与核心链路
 
